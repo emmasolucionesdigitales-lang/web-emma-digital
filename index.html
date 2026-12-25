@@ -288,10 +288,25 @@
   <h2 class="section-title">Apps que hacen<br>crecer tu negocio</h2>
   <p class="section-sub">Desarrollamos software a medida pensado para soderías, distribuidoras y pequeños negocios.</p>
   <div class="apps-grid">
+    <div class="app-card" onclick="abrirModal('modal-reparto-offline')">
+      <div class="app-ico" style="background:rgba(16,185,129,0.15);border:1px solid rgba(16,185,129,0.3);">📴</div>
+      <div class="app-name">Reparto Off line</div>
+      <div class="app-desc">La versión simple del Sistema de Reparto: clientes, ventas, fiados, stock y caja — pero sin nube ni mensualidad. Pagás una vez y listo.</div>
+      <div class="app-tags">
+        <span class="app-tag">Sin mensualidad</span>
+        <span class="app-tag">100% offline</span>
+        <span class="app-tag">Clientes</span>
+        <span class="app-tag">Fiados</span>
+        <span class="app-tag">PWA</span>
+      </div>
+      <div class="app-precio">💰 $25.000 pago único</div>
+      <div class="app-tiempo">⏱ Lista en 24-48 hs</div>
+      <span class="ver-mas">👁 Ver cómo funciona →</span>
+    </div>
     <div class="app-card" onclick="abrirModal('modal-reparto')">
       <div class="app-ico ico-blue">🚚</div>
       <div class="app-name">Sistema de Reparto</div>
-      <div class="app-desc">Gestioná tus repartos diarios, clientes, stock, cobros y envases desde el celular. Historial completo, sincronizado en la nube.</div>
+      <div class="app-desc">Gestioná tus repartos diarios, clientes, stock, cobros y envases desde el celular. Con tus datos en la nube, multiusuario y soporte continuo incluido.</div>
       <div class="app-tags">
         <span class="app-tag">Clientes</span>
         <span class="app-tag">Stock</span>
@@ -510,6 +525,10 @@
     <div class="faq-a">Sí. Tenemos una versión multi-usuario donde el dueño puede crear cuentas para sus repartidores, asignarles sectores y ver el resumen de todos desde un panel central.</div>
   </div>
   <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">¿Cuál es la diferencia entre Off line, Individual y Multi?</div>
+    <div class="faq-a">Off line es la versión más simple: pagás una sola vez, sin mensualidad, y todo queda guardado en tu celular sin necesitar internet. Individual y Multi guardan los datos en la nube, incluyen soporte y actualizaciones, y se pueden usar desde más de un dispositivo. Multi además te deja sumar hasta 3 repartidores con un panel central. Podés arrancar con Off line y pasar a Individual o Multi cuando tu negocio lo necesite.</div>
+  </div>
+  <div class="faq-item">
     <div class="faq-q" onclick="toggleFaq(this)">¿Qué pasa si tengo un problema?</div>
     <div class="faq-a">Nos escribís por WhatsApp y lo resolvemos rápido. Ofrecemos soporte continuo a todos nuestros clientes, incluyendo actualizaciones y mejoras periódicas sin costo adicional.</div>
   </div>
@@ -527,7 +546,84 @@
     <h2 class="section-title">Precios claros,<br>sin sorpresas</h2>
     <p class="section-sub">Setup único + suscripción mensual. Sin contratos largos ni costos ocultos.</p>
 
+    <!-- COMPARATIVA REPARTO -->
+    <div id="comparar" style="margin-bottom:48px;">
+      <div class="section-chip" style="margin-bottom:12px">¿Cuál elijo?</div>
+      <h3 class="section-title" style="font-size:clamp(22px,3vw,36px)">Off line, Individual o Multi</h3>
+      <p class="section-sub" style="margin-bottom:24px;">Las tres hacen lo mismo en el día a día: clientes, ventas, fiados, stock y caja. La diferencia está en la nube, el soporte y cuántos repartidores manejás.</p>
+      <table class="medida-tabla">
+        <thead>
+          <tr>
+            <th></th>
+            <th>📴 Off line</th>
+            <th>🚚 Individual</th>
+            <th>👥 Multi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="nivel">Precio</span></td>
+            <td><span class="precio-desde">$25.000</span> pago único</td>
+            <td>Setup $30.000 + <span class="precio-desde">$15.000</span>/mes</td>
+            <td>Setup $45.000 + <span class="precio-desde">$40.000</span>/mes</td>
+          </tr>
+          <tr>
+            <td><span class="nivel">Para quién</span></td>
+            <td>Arrancar sin gastar de más</td>
+            <td>Soderías y distribuidoras solas</td>
+            <td>Empresas con repartidores a cargo</td>
+          </tr>
+          <tr>
+            <td><span class="nivel">Repartidores</span></td>
+            <td>Vos solo</td>
+            <td>Vos solo</td>
+            <td>Dueño + hasta 3</td>
+          </tr>
+          <tr>
+            <td><span class="nivel">Dónde viven los datos</span></td>
+            <td>En tu celular</td>
+            <td>En la nube (Firebase)</td>
+            <td>En la nube (Firebase)</td>
+          </tr>
+          <tr>
+            <td><span class="nivel">Backup</span></td>
+            <td>Manual (archivo descargable)</td>
+            <td>Automático y diario</td>
+            <td>Automático y diario</td>
+          </tr>
+          <tr>
+            <td><span class="nivel">Multi-dispositivo</span></td>
+            <td>No</td>
+            <td>Sí</td>
+            <td>Sí</td>
+          </tr>
+          <tr>
+            <td><span class="nivel">Soporte y actualizaciones</span></td>
+            <td>No incluido</td>
+            <td>Incluido</td>
+            <td>Incluido</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="font-size:13px;color:var(--muted);margin-top:10px;">💡 Empezás con la que necesitás hoy y pasás a otra cuando tu negocio crece, sin perder tu forma de trabajar.</p>
+    </div>
+
     <div class="precios-grid">
+      <div class="precio-card">
+        <div class="precio-ico">📴</div>
+        <div class="precio-nombre">Reparto Off line</div>
+        <div class="precio-sub">Para arrancar sin mensualidad</div>
+        <div class="precio-setup"><span>Pago único</span><strong>$25.000</strong></div>
+        <div class="precio-mensual" style="font-size:17px;color:var(--muted);font-family:'Inter',sans-serif;font-weight:600;">Sin mensualidad</div>
+        <ul class="precio-lista">
+          <li>Clientes, ventas y fiados</li>
+          <li>Stock y caja diaria</li>
+          <li>100% en tu celular</li>
+          <li>Upgrade a Individual cuando quieras</li>
+        </ul>
+        <a href="#contacto" class="precio-btn">Lo quiero →</a>
+      </div>
+
       <div class="precio-card">
         <div class="precio-ico">🚚</div>
         <div class="precio-nombre">Reparto Individual</div>
@@ -659,6 +755,7 @@
     <input class="form-input" type="text" id="e-neg" placeholder="Nombre de tu negocio" />
     <select class="form-input" id="e-app">
       <option value="">¿Qué te interesa?</option>
+      <option>Reparto Off line</option>
       <option>Sistema de Reparto</option>
       <option>Emma Control (finanzas)</option>
       <option>App para Kioscos</option>
@@ -686,6 +783,60 @@
 </footer>
 
 <a href="https://wa.me/543813399962?text=Hola!%20Vi%20su%20web%20y%20me%20interesa%20saber%20m%C3%A1s" class="wa-float" target="_blank">💬</a>
+
+<!-- MODAL REPARTO OFF LINE -->
+<div class="modal-overlay" id="modal-reparto-offline" onclick="cerrarModal(event,'modal-reparto-offline')">
+  <div class="modal">
+    <button class="modal-close" onclick="document.getElementById('modal-reparto-offline').classList.remove('active')">✕</button>
+    <div class="modal-header">
+      <div class="modal-ico">📴</div>
+      <div class="modal-title">Reparto Off line</div>
+      <div class="modal-subtitle">La versión simple del Sistema de Reparto. Clientes, ventas, fiados y stock desde el celular — sin nube, sin internet y sin mensualidad.</div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-screen">
+        <div class="mock-bar">
+          <div class="mock-dot" style="background:#ff5f57"></div>
+          <div class="mock-dot" style="background:#febc2e"></div>
+          <div class="mock-dot" style="background:#28c840"></div>
+          <div class="mock-title">📴 Off line — Martes 29/04</div>
+        </div>
+        <div class="mock-stat-row" style="margin-bottom:14px;">
+          <div class="mock-stat"><div class="mock-stat-val" style="color:#60a5fa;">9</div><div class="mock-stat-lbl">Clientes hoy</div></div>
+          <div class="mock-stat"><div class="mock-stat-val" style="color:#4ade80;">$61.000</div><div class="mock-stat-lbl">Cobrado</div></div>
+          <div class="mock-stat"><div class="mock-stat-val" style="color:#f472b6;">5</div><div class="mock-stat-lbl">Envases fuera</div></div>
+        </div>
+        <div class="mock-row">
+          <div class="mock-ava" style="background:rgba(59,130,246,0.2);">👤</div>
+          <div class="mock-info"><div class="mock-name">Díaz, Marcela</div><div class="mock-detail">1x Bidón 20L · $4.000</div></div>
+          <span class="mock-badge badge-green">✓ Pagó</span>
+        </div>
+        <div class="mock-row">
+          <div class="mock-ava" style="background:rgba(245,158,11,0.2);">👤</div>
+          <div class="mock-info"><div class="mock-name">Suárez, Hugo</div><div class="mock-detail">2x Bidón 10L · $3.600</div></div>
+          <span class="mock-badge badge-yellow">⏳ Debe</span>
+        </div>
+        <div class="mock-row">
+          <div class="mock-ava" style="background:rgba(16,185,129,0.2);">📴</div>
+          <div class="mock-info"><div class="mock-name">Guardado en tu celular</div><div class="mock-detail">Sin conexión a internet</div></div>
+          <span class="mock-badge badge-blue">✓ Listo</span>
+        </div>
+      </div>
+      <div class="modal-features">
+        <div class="modal-feat"><div class="modal-feat-ico">👥</div><div class="modal-feat-txt"><strong>Clientes y envases</strong>Historial, deuda y envases de cada cliente.</div></div>
+        <div class="modal-feat"><div class="modal-feat-ico">💰</div><div class="modal-feat-txt"><strong>Cobros y fiados</strong>Registrá pagos y deudas al instante.</div></div>
+        <div class="modal-feat"><div class="modal-feat-ico">📦</div><div class="modal-feat-txt"><strong>Stock y caja diaria</strong>Bidones, sifones y arqueo del día.</div></div>
+        <div class="modal-feat"><div class="modal-feat-ico">📴</div><div class="modal-feat-txt"><strong>100% offline</strong>No necesita internet ni cuenta en la nube.</div></div>
+        <div class="modal-feat"><div class="modal-feat-ico">💳</div><div class="modal-feat-txt"><strong>Pago único</strong>$25.000 una sola vez, sin mensualidad.</div></div>
+        <div class="modal-feat"><div class="modal-feat-ico">⬆️</div><div class="modal-feat-txt"><strong>Upgrade cuando quieras</strong>Pasás a Individual o Multi sin perder tu forma de trabajar.</div></div>
+      </div>
+      <div class="modal-cta">
+        <a href="https://wa.me/543813399962?text=Hola!%20Me%20interesa%20Reparto%20Off%20line" target="_blank" class="modal-btn-wa">💬 Quiero Off line</a>
+        <a href="#comparar" class="modal-btn-ghost" onclick="document.getElementById('modal-reparto-offline').classList.remove('active')">📊 Comparar versiones</a>
+      </div>
+    </div>
+  </div>
+</div>
 
 <!-- MODAL REPARTO -->
 <div class="modal-overlay" id="modal-reparto" onclick="cerrarModal(event,'modal-reparto')">
